@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>p5.js selector de color</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    label {
+      display: block;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <label for="selectColor">Elige color:</label>
+  <select id="selectColor">
+    <option value="#FF0000">Rojo</option>
+    <option value="#00FF00">Verde</option>
+    <option value="#0000FF">Azul</option>
+    <option value="#FFFF00">Amarillo</option>
+    <option value="#FF00FF">Magenta</option>
+  </select>
+
+  <div id="canvasWrapper"></div>
+
+  <script src="sketch.js"></script>
+
+</body>
+</html>
